@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "bjZvy1Sw734=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ayabo\\Projects\\personal-finance-tracker\\backend\\FinanceTracker.Api\\FinanceTracker.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ayabo\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.16\\microsoft.aspnetcore.openapi.10.0.16.nupkg.sha512",
+    "C:\\Users\\ayabo\\.nuget\\packages\\microsoft.openapi\\2.13.0\\microsoft.openapi.2.13.0.nupkg.sha512"
+  ],
+  "logs": []
+}
